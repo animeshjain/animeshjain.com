@@ -1,0 +1,16 @@
+# Secrets
+.secrets/.env
+.secrets/.env.*
+!.secrets/.env.sample
+
+# IDE
+.idea/
+
+# Node
+node_modules/
+
+# Wrangler
+.wrangler/
+
+# OS
+.DS_Store
